@@ -38,7 +38,7 @@ const Inicio = () => {
         // Con || (OR lógico) cualquier falsy 0, false, null, undefined
         // Con ?? (Fusión nula, Nullish Coalescing Operator)
         setServicios(datos.servicios ?? []); // ?? retorna B unicamente si es A es null
-        setCantidadServicios(datos.cantidadServicios ?? 0);
+        setCantidadServicios(datos.cantidadTotal ?? 0);
         setTotalPaginas(datos.totalPaginas ?? 1);
 
         if (
